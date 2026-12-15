@@ -1,193 +1,380 @@
- <escape># ✈️ AeroSync AI
+ <escape><div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,40:075985,100:06B6D4&text=AEROSYNC%20AI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=INTELLIGENT%20AIRLINE%20DISRUPTION%20RECOVERY&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=AEROSYNC+AI;INTELLIGENT+AIRLINE+RECOVERY;DETECT.+PREDICT.+OPTIMIZE.+RECOVER." alt="Animated AeroSync AI Title" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=06B6D4&center=true&vCenter=true&width=850&lines=DETECT+%E2%86%92+ANALYZE+%E2%86%92+PREDICT;OPTIMIZE+%E2%86%92+SIMULATE+%E2%86%92+RECOVER;THE+FUTURE+OF+SMART+AIRLINE+OPERATIONS" />
 
-### 🧠 AI-Powered Airline Disruption Recovery & Decision Support Platform
+<br/>
 
-**Turning airline disruptions into intelligent, explainable recovery decisions.**
+<img src="https://img.shields.io/badge/AI-POWERED-06B6D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PLATFORM-AIRLINE%20INTELLIGENCE-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-22C55E?style=for-the-badge" />
 
-[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://aerosync-ai-beta.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/ThirusenthilkumarC/AeroSync-AI)
-[![Status](https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-success?style=for-the-badge)](#-project-status)
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:001F3F,50:0077B6,100:00D9FF&height=120&section=header" width="100%" />
+<a href="https://aerosync-ai-beta.vercel.app/">
+<img src="https://img.shields.io/badge/LAUNCH%20LIVE%20APPLICATION-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://github.com/ThirusenthilkumarC/AeroSync-AI">
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
 ---
 
-## 🚀 About The Project
+# ✈️ 01. Project Overview
 
-AeroSync AI is an intelligent airline operations decision-support platform designed to help airline operations teams manage flight disruptions efficiently.
+**AeroSync AI** is an AI-powered airline disruption recovery and decision-support platform designed to help airline operations teams manage complex operational disruptions.
 
-A single delayed flight can affect aircraft rotations, crew availability, passenger connections, gate assignments, and the entire airline network.
+A single flight delay can affect multiple interconnected operations:
 
-AeroSync AI analyzes these interconnected dependencies and helps controllers understand the operational impact before making recovery decisions.
+- Aircraft rotations
+- Crew availability
+- Gate assignments
+- Passenger connections
+- Flight schedules
+- Network-wide operations
 
-### ⚡ Our Core Workflow
+AeroSync AI analyzes these dependencies and generates intelligent recovery alternatives to help operations controllers make faster and better-informed decisions.
 
-`DETECT` → `ANALYZE` → `PREDICT` → `OPTIMIZE` → `SIMULATE` → `EXPLAIN` → `APPROVE` → `REPLAN`
+### Our Mission
 
----
-
-## 🎯 Problem Statement
-
-Traditional airline disruption management faces several challenges:
-
-- ✈️ Flight delays and cancellations
-- 👨‍✈️ Crew duty-time and rest constraints
-- 🛫 Aircraft and gate conflicts
-- 👥 Passenger connection risks
-- 🔗 Downstream flight dependencies
-- 🌐 Network-wide disruption impact
-
-A single operational issue can create a chain reaction across an airline network.
-
-### 💡 Our Solution
-
-AeroSync AI combines artificial intelligence, optimization, prediction, simulation, and network analysis to support better operational decisions.
+> Transform reactive airline disruption management into intelligent, predictive, explainable, and network-aware recovery.
 
 ---
 
-## ✨ Key Features
+# 🚨 02. The Problem
 
-| Feature | Description |
+Traditional airline operations face several challenges when unexpected disruptions occur.
+
+| Challenge | Operational Impact |
 |---|---|
-| 🚨 Disruption Center | Monitor airline disruptions and operational impact |
-| 🤖 AI Recovery Planner | Generate and compare recovery alternatives |
-| 🌐 Network Analysis | Visualize disruption propagation |
-| 🎲 What-If Sandbox | Simulate alternative operational decisions |
-| 👨‍✈️ Crew Monitoring | Track crew availability and duty constraints |
-| 👥 Passenger Analysis | Identify affected and connecting passengers |
-| 🛫 Aircraft Management | Monitor aircraft rotations and availability |
-| 🔄 Auto Replanning | Recalculate recovery plans after new disruptions |
-| 🧠 Explainable AI | Understand why a recovery option is recommended |
+| Flight Delays | Schedule disruption |
+| Aircraft Issues | Rotation conflicts |
+| Crew Issues | Duty-time violations |
+| Gate Conflicts | Airport operational delays |
+| Passenger Connections | Missed connections |
+| Network Dependencies | Cascading disruptions |
+
+### The Disruption Cascade
+
+```text
+             🚨 FLIGHT DELAY
+                    |
+                    v
+             ✈️ AIRCRAFT ROTATION
+                    |
+                    v
+              👨‍✈️ CREW RISK
+                    |
+                    v
+               🛫 GATE CONFLICT
+                    |
+                    v
+             👥 PASSENGER IMPACT
+                    |
+                    v
+             🔗 MISSED CONNECTIONS
+                    |
+                    v
+             🌐 NETWORK DISRUPTION
+                    |
+                    v
+               🤖 AI RECOVERY
+```
 
 ---
 
-## 🖥️ Product Preview
+# 💡 03. Our Solution
+
+AeroSync AI combines optimization algorithms, predictive intelligence, network analysis, simulation, and AI-powered explanations.
+
+### Intelligent Recovery Pipeline
+
+```text
+🚨 DISRUPTION DETECTED
+         |
+         v
+   🔍 IMPACT ANALYSIS
+         |
+         v
+   🔮 RISK PREDICTION
+         |
+         v
+   🧩 CONSTRAINT VALIDATION
+         |
+         v
+   🤖 RECOVERY OPTIMIZATION
+         |
+         v
+   📋 MULTIPLE RECOVERY PLANS
+         |
+         v
+   🎲 WHAT-IF SIMULATION
+         |
+         v
+   🧠 AI EXPLANATION
+         |
+         v
+   👨‍✈️ HUMAN APPROVAL
+         |
+         v
+   🔄 CONTINUOUS REPLANNING
+```
+
+---
+
+# 🧠 04. AI-Powered Recovery Planning
+
+The Recovery Planner is a central part of AeroSync AI.
+
+It helps evaluate alternative operational decisions instead of focusing on only one delayed flight.
+
+## Recovery Plan Generation
+
+```text
+                🚨 DISRUPTION
+                      |
+                      v
+               IMPACT ANALYSIS
+                      |
+                      v
+              CONSTRAINT ENGINE
+                      |
+                      v
+                OR-TOOLS
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       PLAN A       PLAN B      PLAN C
+          |           |           |
+          v           v           v
+       EVALUATE     EVALUATE    EVALUATE
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+               BEST ALTERNATIVE
+                      |
+                      v
+                AI EXPLANATION
+                      |
+                      v
+               HUMAN APPROVAL
+```
+
+## Recovery Plan Alternatives
+
+| Recovery Option | Action | Expected Evaluation |
+|---|---|---|
+| Plan A | Aircraft Swap | Rotation feasibility |
+| Plan B | Crew Reassignment | Crew constraints |
+| Plan C | Departure Adjustment | Schedule impact |
+| Plan D | Gate Reassignment | Gate availability |
+| Plan E | Passenger Rebooking | Connection impact |
+
+*These are example recovery alternatives, not claims that every option is currently implemented in the application.*
+
+## Recovery Evaluation Factors
+
+- Aircraft availability
+- Crew duty-time constraints
+- Minimum turnaround time
+- Gate availability
+- Passenger connection risks
+- Flight delay impact
+- Network-wide consequences
+- Operational feasibility
+
+---
+
+# 🎲 05. What-If Simulation Engine
+
+The What-If Sandbox helps controllers evaluate alternative decisions before selecting a recovery option.
+
+### Example Scenario
+
+```text
+CURRENT SITUATION
+       |
+       v
+   FLIGHT DELAY
+       |
+       v
+  AIRCRAFT ROTATION RISK
+       |
+       v
+  PASSENGER CONNECTION RISK
+       |
+       v
+  WHAT-IF SIMULATION
+       |
+       +----------------------+
+       |          |           |
+       v          v           v
+   SWAP         CHANGE      REBOOK
+  AIRCRAFT       GATE     PASSENGERS
+       |          |           |
+       +----------+-----------+
+                  |
+                  v
+          COMPARE IMPACT
+                  |
+                  v
+          REVIEW RECOVERY
+```
+
+Questions the controller can explore:
+
+- What if we swap the aircraft?
+- What if we assign another crew?
+- What if we change the departure time?
+- What if we change the gate?
+- What if we rebook passengers?
+
+---
+
+# 🌐 06. Network Disruption Analysis
+
+AeroSync AI considers the airline network as an interconnected operational system.
+
+```text
+             ✈️ AIRCRAFT
+                  |
+                  v
+             👨‍✈️ CREW
+                  |
+                  v
+              🛫 GATE
+                  |
+                  v
+              ✈️ FLIGHT
+                  |
+                  v
+            👥 PASSENGERS
+                  |
+                  v
+            🔗 CONNECTIONS
+                  |
+                  v
+            🌐 NETWORK IMPACT
+```
+
+This helps operations teams understand how one disruption can affect connected flights and resources.
+
+---
+
+# ✨ 07. Key Features
+
+| Module | Description |
+|---|---|
+| 🚨 Disruption Center | Monitor active operational disruptions |
+| 🤖 AI Recovery Planner | Evaluate recovery alternatives |
+| 🌐 Network Analysis | Understand disruption cascades |
+| 🎲 What-If Sandbox | Simulate operational scenarios |
+| 👨‍✈️ Crew Management | Monitor crew constraints |
+| 👥 Passenger Analysis | Analyze affected passengers |
+| ✈️ Aircraft Management | Track aircraft rotations |
+| 🛫 Gate Management | Monitor gate assignments |
+| 🔄 Replanning | Recalculate plans after changes |
+| 🧠 AI Explanations | Explain recommendations |
+
+---
+
+# 🖥️ 08. Application Screenshots
 
 <div align="center">
 
 ### 📊 Operations Dashboard
 
-<img src="screenshots/dashboard.png" width="90%" alt="AeroSync AI Dashboard" />
+<img src="screenshots/dashboard.png" width="95%" alt="Operations Dashboard"/>
 
 ### 🚨 Disruption Center
 
-<img src="screenshots/disruption-center.png" width="90%" alt="Disruption Center" />
+<img src="screenshots/disruption-center.png" width="95%" alt="Disruption Center"/>
 
 ### 🤖 AI Recovery Planner
 
-<img src="screenshots/recovery-plan.png" width="90%" alt="AI Recovery Planner" />
+<img src="screenshots/recovery-plan.png" width="95%" alt="Recovery Planner"/>
 
 ### 🎲 What-If Sandbox
 
-<img src="screenshots/what-if.png" width="90%" alt="What If Sandbox" />
+<img src="screenshots/what-if.png" width="95%" alt="What If Sandbox"/>
 
 ### 🌐 Airline Network Map
 
-<img src="screenshots/network-map.png" width="90%" alt="Airline Network Map" />
+<img src="screenshots/network-map.png" width="95%" alt="Network Map"/>
 
 </div>
 
 ---
 
-## 🧠 Hybrid AI Architecture
+# 🏗️ 09. Hybrid AI Architecture
 
-AeroSync AI uses multiple intelligent technologies to solve different operational challenges.
+AeroSync AI uses multiple AI and mathematical approaches.
 
-```text
-                 🚨 DISRUPTION
-                       |
-                       v
-                🔍 IMPACT ANALYSIS
-                       |
-                       v
-               🔮 RISK PREDICTION
-                       |
-                       v
-              🧩 CONSTRAINT CHECK
-                       |
-                       v
-              🤖 OR-TOOLS ENGINE
-                       |
-                       v
-              📋 RECOVERY PLANS
-                       |
-                       v
-               🎲 SIMULATION
-                       |
-                       v
-              🧠 AI EXPLANATION
-                       |
-                       v
-              👨‍✈️ HUMAN APPROVAL
-                       |
-                       v
-                🔄 AUTO REPLAN
-```
-
-### 🤖 AI Technologies
-
-| Technology | Purpose |
+| Technology | Responsibility |
 |---|---|
 | Google OR-Tools | Constraint optimization |
-| XGBoost / LightGBM | Delay risk prediction |
-| Graph Analysis | Network dependency analysis |
-| Monte Carlo | What-if simulation |
-| LLM | AI Copilot and explanations |
+| XGBoost / LightGBM | Risk prediction |
+| Graph Analysis | Network dependencies |
+| Monte Carlo | Simulation |
+| LLM | Natural language explanations |
 | RAG | Operational knowledge retrieval |
 | Isolation Forest | Anomaly detection |
 
----
-
-## 🏗️ System Architecture
+### Architecture Diagram
 
 ```text
-              🌐 FRONTEND
-             React + Tailwind
-                    |
-                    v
-                REST API
-                    |
-                    v
-            NODE.JS / EXPRESS
-               /         \
-              /           \
-             v             v
-        SUPABASE        AI SERVICE
-        PostgreSQL          |
-                            v
-                         PYTHON
-                            |
-               +------------+------------+
-               |            |            |
-               v            v            v
-           OR-TOOLS    PREDICTION    SIMULATION
+                  FRONTEND
+                     |
+                     v
+                 REST API
+                     |
+           +---------+---------+
+           |                   |
+           v                   v
+       BACKEND              AI SERVICE
+           |                   |
+           v                   v
+       DATABASE          INTELLIGENCE
+                               |
+               +---------------+---------------+
+               |               |               |
+               v               v               v
+           OR-TOOLS        PREDICTION       SIMULATION
+               |               |               |
+               +---------------+---------------+
+                               |
+                               v
+                         AI EXPLANATION
+                               |
+                               v
+                        HUMAN APPROVAL
 ```
 
 ---
 
-## 🛠️ Technology Stack
+# 🛠️ 10. Technology Stack
 
 <div align="center">
 
-### Frontend
+### Frontend Technologies
 
 <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite" />
 
-### Backend
+### Backend Technologies
 
 <img src="https://skillicons.dev/icons?i=nodejs,express" />
 
-### Database
+### Database Technologies
 
 <img src="https://skillicons.dev/icons?i=postgres,supabase" />
 
-### AI & Development
+### AI & Development Tools
 
 <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 
@@ -195,7 +382,7 @@ AeroSync AI uses multiple intelligent technologies to solve different operationa
 
 ---
 
-## 📂 Project Structure
+# 📂 11. Project Structure
 
 ```text
 AeroSync-AI/
@@ -243,58 +430,79 @@ AeroSync-AI/
 
 ---
 
-## 🔄 Core Operational Workflow
+# 🔌 12. API Architecture
 
-1. **Detect** – Identify flight delays, cancellations, and operational issues.
-2. **Analyze** – Evaluate affected aircraft, crew, gates, and passengers.
-3. **Predict** – Estimate downstream disruption risks.
-4. **Optimize** – Generate feasible recovery alternatives.
-5. **Simulate** – Test different operational scenarios.
-6. **Explain** – Provide understandable AI recommendations.
-7. **Approve** – Allow controllers to review recovery decisions.
-8. **Re-plan** – Recalculate when new disruptions occur.
+```text
+              FRONTEND
+                  |
+                  v
+             EXPRESS API
+                  |
+      +-----------+-----------+
+      |           |           |
+      v           v           v
+   FLIGHTS   DISRUPTIONS   CREW
+      |           |           |
+      v           v           v
+  AIRCRAFT     RECOVERY     GATES
+      |           |           |
+      +-----------+-----------+
+                  |
+                  v
+              AI SERVICE
+                  |
+                  v
+             OPTIMIZATION
+```
 
 ---
 
-## 👨‍✈️ Human-in-the-Loop Intelligence
+# 🔐 13. Human-in-the-Loop Intelligence
 
-AeroSync AI supports airline controllers instead of replacing them.
+AeroSync AI is designed as a decision-support system.
 
-- Intelligent recovery recommendations
-- Constraint validation
-- Explainable recovery alternatives
+It provides:
+
+- Intelligent recommendations
+- Explainable recovery options
+- Operational constraint validation
 - What-if simulation
 - Network impact analysis
-- Human approval before operational decisions
 
 **The final operational decision remains with the human controller.**
 
 ---
 
-## 🚀 Live Deployment
+# 🚀 14. Live Application
 
 <div align="center">
 
-### Experience AeroSync AI
+<a href="https://aerosync-ai-beta.vercel.app/">
 
-[![Visit Website](https://img.shields.io/badge/OPEN-AEROSYNC%20AI-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://aerosync-ai-beta.vercel.app/)
+<img src="https://img.shields.io/badge/EXPLORE%20AEROSYNC%20AI-OPEN%20LIVE%20APP-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
 
-**Live Application:** https://aerosync-ai-beta.vercel.app/
+</a>
+
+**Live URL:** https://aerosync-ai-beta.vercel.app/
+
+**Repository:** https://github.com/ThirusenthilkumarC/AeroSync-AI
 
 </div>
 
 ---
 
-## 👥 Team AeroSync AI
+# 👥 15. Meet The Team
 
-| Team Member | Role |
+| Name | Role |
 |---|---|
 | Meena R | Team Leader & UI/UX Designer |
 | Ayyappan R | Backend Developer |
 | Thirusenthilkumar C | Full Stack Developer & AI Integration |
 | Sagaya Hervin A | UI/UX & Visual Designer |
 
-### 💻 My Contributions — Thirusenthilkumar C
+### 💻 My Contributions
+
+**Thirusenthilkumar C — Full Stack Developer & AI Integration**
 
 - Frontend development
 - Backend integration
@@ -304,43 +512,52 @@ AeroSync AI supports airline controllers instead of replacing them.
 
 ---
 
-## 📌 Project Status
-
-![Development](https://img.shields.io/badge/Development-Active-success?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Web-blue?style=flat-square)
-![AI](https://img.shields.io/badge/Technology-Hybrid%20AI-purple?style=flat-square)
-
-AeroSync AI is under active development as an intelligent airline disruption recovery prototype.
-
----
-
-## 👨‍💻 Developer
+# 👨‍💻 16. Developer Profile
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Thirusenthilkumar+C;Full+Stack+Developer;AI+Integration+Enthusiast;Building+Innovative+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=THIRUSENTHILKUMAR+C;FULL+STACK+DEVELOPER;AI+INTEGRATION+ENTHUSIAST;BUILDING+INNOVATIVE+SOLUTIONS" />
 
 ### Thirusenthilkumar C
 
-**Full Stack Developer | AI Integration**
+**Full Stack Developer | Software Developer**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ThirusenthilkumarC)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/thirusenthilkumar/)
+<a href="https://github.com/ThirusenthilkumarC">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/thirusenthilkumar/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
 </div>
 
 ---
 
+# 📌 17. Project Status
+
+<img src="https://img.shields.io/badge/Project-Active%20Development-success?style=for-the-badge"/>
+
+AeroSync AI is being developed as an AI-powered airline disruption recovery prototype.
+
+Future improvements may include:
+
+- Advanced recovery optimization
+- Improved predictive models
+- More detailed network visualization
+- Enhanced simulation capabilities
+- Additional operational integrations
+
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00D9FF&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:020617,50:075985,100:06B6D4&section=footer&text=AEROSYNC%20AI&fontSize=32&fontColor=FFFFFF&animation=fadeIn" width="100%" />
 
-### ✈️ AeroSync AI
+### ✈️ DETECT. PREDICT. OPTIMIZE. RECOVER.
 
-**Detect. Predict. Optimize. Simulate. Explain. Recover.**
+**Building the future of intelligent airline operations.**
 
-*Building the future of intelligent airline operations.*
-
-⭐ If you like this project, consider giving it a star!
+⭐ If you like AeroSync AI, give this repository a star!
 
 </div></escape>
