@@ -599,22 +599,26 @@ AeroSync AI is under active development as an AI-powered airline disruption reco
 
 ---
 
-# 👨‍💻 20 | DEVELOPER
+## 👨‍💻 Developer
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=2500&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=THIRUSENTHILKUMAR+C;FULL+STACK+DEVELOPER;AI+INTEGRATION+ENTHUSIAST;BUILDING+INNOVATIVE+SOLUTIONS"/>
+<img src="https://github.com/ThirusenthilkumarC.png" width="120" />
 
 ### Thirusenthilkumar C
 
-**Full Stack Developer | Software Developer**
+**Full Stack Developer**
+
+Passionate about building modern web applications,
+exploring new technologies, and creating innovative
+digital solutions.
 
 <a href="https://github.com/ThirusenthilkumarC">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/thirusenthilkumar/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
