@@ -613,7 +613,7 @@ AeroSync AI is under active development as an AI-powered airline disruption reco
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/thiruneelakandi-s-82a24b406">
+<a href="https://www.linkedin.com/in/thirusenthilkumar/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
